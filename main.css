@@ -1,23 +1,46 @@
-
-
 h1 {
   font-size: 40px;
-  font-family: Arial
+  font-family: Arial, sans-serif;
 }
+
 h2 {
   font-size: 25px;
-  font-family: Arial
+  font-family: Arial, sans-serif;
 }
+
 h3 {
-  font-family: Arial
+  font-family: Arial, sans-serif;
 }
+
 p {
   font-size: 14px;
-  font-family: Arial
+  font-family: Arial, sans-serif;
 }
 
 div {
   background-color: darkcyan;
   text-align: right;
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
 }
 
+td {
+  padding: 12px 16px;
+  border: 1px solid #cccccc;
+  text-align: left;
+  vertical-align: top;
+}
+
+td:first-child {
+  width: 25%;
+  font-weight: bold;
+  background-color: #e8f2ec;
+}
+
+tr:nth-child(even) {
+  background-color: #f5f5f5;
+}
