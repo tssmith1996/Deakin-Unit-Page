@@ -17,6 +17,9 @@ p {
   font-family: Arial, sans-serif;
 }
 
+div {
+  background-color: darkcyan;
+  text-align: right;
 table {
   width: 100%;
   border-collapse: collapse;
